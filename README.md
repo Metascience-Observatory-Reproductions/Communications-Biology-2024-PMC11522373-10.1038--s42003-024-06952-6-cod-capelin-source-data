@@ -152,7 +152,7 @@ at every counted cell.
 - **The screen's blocks.** It listed 226 (survived) and 228 (Fig5d) blocks and none for the
   consumption sheet; here 239, 241 and 239 varying rows reproduce.
 - **Other sheets.** The screen tested 1,449 columns and rows of the workbook and flagged only the
-  sheets above (`screen/run_meta.json`, 454 blocks at any tier, equal to the 226 + 228 listed). We
+  sheets above (the screen's run record, 454 blocks at any tier, equal to the 226 + 228 listed). We
   did not try other transformations of `Fig5a`, `Fig5b` or `Fig5ab-xy-data`.
 
 ## Open checks
@@ -313,7 +313,6 @@ cover the rest of the reproduction.
 | `row_parameters.csv` | the fitted a and b of every row |
 | `compare_survived_from_consumption.csv` | stage 2: survived sheet from the consumption sheet's a, b |
 | `checks.py` | the supporting observations above |
-| `screen/run_meta.json` | the detector's run record for this paper |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
 
 ## Run

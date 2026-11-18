@@ -108,8 +108,10 @@ print("   text (Results): 'an areal consumption rate of 3.32 million-capelin/km2
 print(f"   100 - 16.2767 * 3.32 = {100 - kk * 3.32:.2f} percent survived for that rate; the last survived-percentage row has"
       f" a = {as_[-1]:.2f}")
 
-print("\n8. What the screen covered (screen/run_meta.json)")
-meta = json.load(open(HERE / "screen" / "run_meta.json"))
+print("\n8. What the screen covered (the screen's run record, kept locally, not in this repository)")
+meta = json.load(open(HERE / "screen" / "run_meta.json")) if (HERE / "screen" / "run_meta.json").exists() else {"inputs": []}
+if not meta["inputs"]:
+    print("   run record not available in this copy")
 for i in meta["inputs"]:
     if i["file"].endswith("xlsx"):
         print(f"   {i['file']}: {i['n_tested']} numeric columns/rows tested, {i['n_hits_all_tiers']} matched blocks at any tier"
